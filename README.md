@@ -120,6 +120,25 @@ model does not use the audio tools, since it hears and speaks directly.
 python -m pytest tests -q
 ```
 
+## Community and acknowledgements
+
+This project stands on the work of the people who made a rooted Echo Dot
+possible in the first place.
+
+- The EchoMuse project, which provides the open firmware runtime this gateway
+  talks to. This gateway is only a client of that firmware; all of the on device
+  audio, LED, and control plumbing comes from EchoMuse.
+- The wider Echo Dot 2nd generation rooting community, whose research into
+  bootrom access, custom firmware, and the device audio pipeline is what lets any
+  of this run at all.
+
+If you are part of that community and you have rooted an Echo Dot 2nd generation
+running EchoMuse, this gateway is meant for you. It is a drop in way to point the
+device at Gemini Live and get a full speech to speech assistant, plus an MCP
+surface for driving the LEDs, volume, speaker, and music. Contributions, issues,
+and forks are welcome. If your firmware fork changes the wire frames, see
+`echo_gateway/protocol.py`, which is the single place the device protocol lives.
+
 ## Notes
 
 - The worker integration tools and the conversation memory feature expect a
