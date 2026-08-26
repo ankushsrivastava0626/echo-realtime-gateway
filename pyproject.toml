@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "echo-realtime-gateway"
+version = "0.1.0"
+description = "Mac-hosted EchoMuse to realtime speech-to-speech gateway"
+requires-python = ">=3.11"
+dependencies = [
+  "audioop-lts==0.2.2; python_version >= '3.13'",
+  "google-genai==2.19.0",
+  "mcp>=1.13,<2",
+  "pocketsphinx==5.1.1",
+  "websockets==15.0.1",
+  "zeroconf==0.150.0",
+]
+
+[project.scripts]
+echo-gateway = "echo_gateway.main:main"
+
+[tool.setuptools.packages.find]
+include = ["echo_gateway*"]
